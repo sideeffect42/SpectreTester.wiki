@@ -1,0 +1,10 @@
+Please note that a "No" in the following table does not mean that the system is immune against Spectre, it just means that there were no successful runs using SpectreTester.
+
+| Vendor   | Model        | Specs                         | Architecture | OS              | Success? |
+|----------+--------------+-------------------------------+--------------+-----------------+----------|
+| Apple    | PowerMac11,2 | Dual-Core PPC 970MP @ 2.3 GHz | ppc64        | Mac OS X 10.5.8 | Y[1]     |
+| Synology | DS106        | Freescale 603e??              | ppc          | NetBSD 7.1      |          |
+| Synology | DS413        | Freescale QorIQ P1022 DS      | ppcspe       | DSM 6.1.4       | N        |
+
+
+[1]: The exploit didn't work successfully in Reduced performance mode
