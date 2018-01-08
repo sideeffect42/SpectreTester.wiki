@@ -8,5 +8,6 @@ Please note that a "No" in the following table does not mean that the system is 
 | Synology | DS106        | Freescale 603e??              | ppc          | NetBSD 7.0.2             | N        |
 | Synology | DS413        | Freescale QorIQ P1022 DS      | ppcspe       | DSM 6.1.4                | N        |
 
-[1]: The exploit didn't work successfully in Reduced performance mode
-[2]: Kernel compiled with `CONFIG_CPU_BPREDICT_DISABLE=y`
+-----
+[1] The exploit didn't work successfully in Reduced performance mode \\
+[2] Kernel compiled with `CONFIG_CPU_BPREDICT_DISABLE=y`
