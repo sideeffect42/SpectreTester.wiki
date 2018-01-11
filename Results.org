@@ -1,12 +1,13 @@
 Please note that a "No" in the following table does not mean that the system is immune against Spectre, it just means that there were no successful runs using SpectreTester.
 
-| Vendor   | Model        | Specs                         | Architecture | OS                       | Success? |
-|----------+--------------+-------------------------------+--------------+--------------------------+----------|
-| Acer     | nyan-big     | Nvidia Tegra K1               | armv7a       | Gentoo Linux/4.14.10     | N[2]     |      
-| Apple    | PowerMac11,2 | IBM PowerPC 970MP             | ppc64        | Mac OS X 10.5.8          | Y[1]     |
-| HP       | dc7600       | Intel Pentium D ???           | amd64        | Debian Jessie 8.10       | N        |
-| Synology | DS106        | Freescale 603e??              | ppc          | NetBSD 7.0.2             | N        |
-| Synology | DS413        | Freescale QorIQ P1022 DS      | ppcspe       | DSM 6.1.4                | N        |
+| Vendor   | Model        | Process                         | Architecture | OS                       | Success? |
+|----------+--------------+---------------------------------+--------------+--------------------------+----------|
+| Acer     | nyan-big     | Nvidia Tegra K1                 | armv7a       | Gentoo Linux/4.14.10     | N[2]     |      
+| Apple    | PowerMac11,2 | IBM PowerPC G5 970MP            | ppc64        | Mac OS X 10.5.8          | Y[1]     |
+| Apple    | PowerBook3,5 | Motorola PowerPC G4e MPC7455    | ppc          | OpenBSD 6.1              | Y        |
+| HP       | dc7600       | Intel Pentium D ???             | amd64        | Debian Jessie 8.10       | N        |
+| Synology | DS106        | Freescale PowerQUICC II MPC8241 | ppc          | NetBSD 7.0.2             | N        |
+| Synology | DS413        | Freescale QorIQ P1022 DS        | ppcspe       | DSM 6.1.4                | N        |
 
 -----
 [1] The exploit didn't work successfully in Reduced performance mode \\
