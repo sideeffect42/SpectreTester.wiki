@@ -2,11 +2,13 @@ Please note that a "No" in the following table does not mean that the system is 
 
 | Vendor   | Model         | Processor                       | Architecture | OS                       | Success? |
 |----------+---------------+---------------------------------+--------------+--------------------------+----------|
-| Acer     | nyan-big      | Nvidia Tegra K1                 | armv7a       | Gentoo Linux/4.14.10     | N[2]     |      
-| Apple    | PowerMac11,2  | IBM PowerPC G5 970MP            | ppc64        | Mac OS X 10.5.8          | Y[1]     |
-| Apple    | PowerBook3,5  | Motorola PowerPC G4e MPC7455    | ppc          | OpenBSD 6.1              | Y        |
+| Acer     | nyan-big      | Nvidia Tegra K1                 | armv7a       | Gentoo Linux/4.14.10     | N[2]     |   
 | Apple    | MacBookPro5,4 | Intel Core 2 Duo P8700          | amd64        | Debian Jessie 8.10       | Y        |
-| HP       | dc7600        | Intel Pentium D ???             | amd64        | Debian Jessie 8.10       | N        |
+| Apple    | PowerBook3,5  | Motorola PowerPC G4e MPC7455    | ppc          | OpenBSD 6.1              | Y        |
+| Apple    | PowerMac3,6   | Motorols PowerPC G4e MPC7455    | ppc          | Mac OS X 10.5.8          | ?        |
+| Apple    | PowerMac11,2  | IBM PowerPC G5 970MP            | ppc64        | Mac OS X 10.5.8          | Y[1]     |
+| HP       | dc7100        | Intel Pentium 4 HT              | amd64        | Debian Jessie 8.10       | ?        |
+| HP       | dc7600        | Intel Pentium D ???             | amd64        | Debian Jessie 8.10       | ?        |
 | Synology | DS106         | Freescale PowerQUICC II MPC8241 | ppc          | NetBSD 7.0.2             | N        |
 | Synology | DS413         | Freescale QorIQ P1022 DS        | ppcspe       | DSM 6.1.4                | N        |
 
